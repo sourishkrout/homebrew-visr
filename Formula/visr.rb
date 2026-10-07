@@ -5,21 +5,21 @@
 class Visr < Formula
   desc "Agent UX testing - Agents Are the New Browsers"
   homepage "https://visr.dev"
-  version "0.3.3"
+  version "0.3.4"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://visr-releases.s3.amazonaws.com/0.3.3/visr_0.3.3_darwin_amd64.tar.gz"
-      sha256 "d98904d20234f1a5aacfbfe5fb5982ad1aec0535ba3912beb82f16262e2a2ea3"
+      url "https://visr-releases.s3.amazonaws.com/0.3.4/visr_0.3.4_darwin_amd64.tar.gz"
+      sha256 "2f0f18a8a581649e284e2a0ca8d71f05c44427d72c827d498d2f2d8a6ba330b2"
 
       define_method(:install) do
         bin.install "visr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://visr-releases.s3.amazonaws.com/0.3.3/visr_0.3.3_darwin_arm64.tar.gz"
-      sha256 "85c50b4dfc218a43a7852eb06b436f2d980d88105b403520731ada23a0b07d64"
+      url "https://visr-releases.s3.amazonaws.com/0.3.4/visr_0.3.4_darwin_arm64.tar.gz"
+      sha256 "cfcb2fd67c18e612b848a4e946518a0a3896150bdc9e2d49662af88b623fdfc5"
 
       define_method(:install) do
         bin.install "visr"
@@ -29,15 +29,15 @@ class Visr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://visr-releases.s3.amazonaws.com/0.3.3/visr_0.3.3_linux_amd64.tar.gz"
-      sha256 "3b932c38c679a28c5448e3fc720b55096d47f5ec9ffcf9453af251add1c82623"
+      url "https://visr-releases.s3.amazonaws.com/0.3.4/visr_0.3.4_linux_amd64.tar.gz"
+      sha256 "305df49282b084612ab6da6feca8e9f4376feaf70d12a6a7187fe28e2981883d"
       define_method(:install) do
         bin.install "visr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://visr-releases.s3.amazonaws.com/0.3.3/visr_0.3.3_linux_arm64.tar.gz"
-      sha256 "c65fad176c479a490ac6083fa14eef981999389cddf77742defd141bc8ce082e"
+      url "https://visr-releases.s3.amazonaws.com/0.3.4/visr_0.3.4_linux_arm64.tar.gz"
+      sha256 "c7a11d217f640a068a20bbfe6a076fb11e01aa2236b8c73df0a311ad3c8b2a17"
       define_method(:install) do
         bin.install "visr"
       end
