@@ -5,21 +5,21 @@
 class Visr < Formula
   desc "Agent UX testing - Agents Are the New Browsers"
   homepage "https://visr.dev"
-  version "0.3.5-rc.0"
+  version "0.3.5"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://visr-releases.s3.amazonaws.com/0.3.5-rc.0/visr_0.3.5-rc.0_darwin_amd64.tar.gz"
-      sha256 "9a95a6ce7c48618daada34cf15034645f3dd443e4a087822bef2b5a8de68c684"
+      url "https://visr-releases.s3.amazonaws.com/0.3.5/visr_0.3.5_darwin_amd64.tar.gz"
+      sha256 "534c13968a2a808f271162c824c7129b17539b4d7c3103c31d3acc501be30fd2"
 
       define_method(:install) do
         bin.install "visr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://visr-releases.s3.amazonaws.com/0.3.5-rc.0/visr_0.3.5-rc.0_darwin_arm64.tar.gz"
-      sha256 "6496382bf3224b4eba91f971ccd1d7552d6a9d77dd843774695c5cff1d027e68"
+      url "https://visr-releases.s3.amazonaws.com/0.3.5/visr_0.3.5_darwin_arm64.tar.gz"
+      sha256 "39a581c62ba03f9e74b76b1018cfb83ffb05643ccb7b0fa31d7e7fcc64dde179"
 
       define_method(:install) do
         bin.install "visr"
@@ -29,15 +29,15 @@ class Visr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://visr-releases.s3.amazonaws.com/0.3.5-rc.0/visr_0.3.5-rc.0_linux_amd64.tar.gz"
-      sha256 "cb9d330a1f72e80f17961d4a6c0165655e57ea2bfcb18ba1986fc7cf3b77b12d"
+      url "https://visr-releases.s3.amazonaws.com/0.3.5/visr_0.3.5_linux_amd64.tar.gz"
+      sha256 "7d55741b31dd33df47476cdce9ec41924f9b7fd1254a0da037f9884fa38abf2f"
       define_method(:install) do
         bin.install "visr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://visr-releases.s3.amazonaws.com/0.3.5-rc.0/visr_0.3.5-rc.0_linux_arm64.tar.gz"
-      sha256 "d0006ecd2a5202b8d4bc84fd871d6031009feba7270e25f4ef53e0528de118c5"
+      url "https://visr-releases.s3.amazonaws.com/0.3.5/visr_0.3.5_linux_arm64.tar.gz"
+      sha256 "3db5fd639bc6beea0644c9dd2837a28f09f058dec9171ffa5072fe8f53bacf2f"
       define_method(:install) do
         bin.install "visr"
       end
